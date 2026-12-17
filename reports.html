@@ -4,154 +4,202 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>التقارير الأسبوعية | آفاق للوساطة المالية</title>
-<script>(function(){var t=null;try{t=localStorage.getItem("afak-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
+<title>التقارير | آفاق للوساطة المالية</title>
+<script>(function(){var t=null;try{t=localStorage.getItem("afak-theme")}catch(e){}document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark")})();</script>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Reem+Kufi:wght@600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#faf7ef;--sf:#fff;--tx:#1b1710;--mu:#6b6454;--gd:#a67c1a;--ln:#e6dec7;--hd:#fff;--ok:#1d7a46;--no:#b3261e;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-:root[data-theme="dark"]{--bg:#12100b;--sf:#1c1810;--tx:#f1ead6;--mu:#a79d83;--gd:#d9b455;--ln:#3a3220;--hd:#17140d;--ok:#4ade80;--no:#f87171;color-scheme:dark}
+:root{--bg:#faf6ea;--sf:#fff;--tx:#1b1710;--mu:#6b6454;--gd:#a67c1a;--ln:#eadfbd;--hd:#fff;--ok:#12805c;--okb:#dff3ea;--no:#c62f2f;--nob:#fbe3e3;--cell:#faf6ea;--cl:#a67c1a;--gl:#a67c1a;color-scheme:light;box-sizing:border-box}
+:root[data-theme="dark"]{--bg:#0b0d10;--sf:#12161b;--tx:#f3f4f6;--mu:#9aa3ad;--gd:#e0b93d;--ln:#262b32;--hd:#0b0d10;--ok:#34c38f;--okb:rgba(52,195,143,.15);--no:#ef5b5b;--nob:rgba(239,91,91,.16);--cell:#1a1f26;--cl:#34c38f;--gl:#c9a227;color-scheme:dark}
 *,*::before,*::after{box-sizing:inherit;margin:0;padding:0}
-body{background:var(--bg);color:var(--tx);font-family:Cairo,Tahoma,sans-serif;line-height:1.6;min-height:100vh}
-a{color:inherit;text-decoration:none}.wrap{max-width:760px;margin:0 auto;padding:0 14px}
+body{background:var(--bg);color:var(--tx);font-family:Cairo,Tahoma,sans-serif;line-height:1.6;min-height:100vh;padding-top:env(safe-area-inset-top,0px);padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+a{color:inherit;text-decoration:none}button,select,input{font:inherit;color:inherit}
+.wrap{max-width:560px;margin:0 auto;padding:0 14px}
 header{background:var(--hd);border-bottom:1px solid var(--ln);position:sticky;top:env(safe-area-inset-top,0px);z-index:30}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
-.brand{display:flex;align-items:center;gap:8px;font-family:"Reem Kufi",Cairo,sans-serif;font-size:15px;font-weight:600}
-.brand img{width:36px;height:36px;border-radius:50%}
-.bk{padding:7px 14px;border-radius:999px;border:1px solid var(--gd);color:var(--gd);font-size:13px}
-h1{font-size:22px;font-weight:800;color:var(--gd);margin:14px 0 10px}
-h2{font-size:15px;font-weight:700;margin-bottom:8px}
-.card{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:14px;margin-bottom:12px}
-.acc{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mu)}.acc b{color:var(--tx);font-weight:700}
-.bdg{display:inline-block;font-size:12px;font-weight:700;border:1px solid var(--gd);color:var(--gd);border-radius:999px;padding:0 10px}
-.sel{display:flex;gap:8px;margin:0 0 12px}.sel select,.sel button{font:inherit;font-size:14px;border:1px solid var(--ln);background:var(--sf);color:var(--tx);border-radius:12px;padding:10px 8px;min-height:44px}
-.sel select{flex:1;min-width:0;font-weight:700}.sel button{width:76px;color:var(--gd);font-weight:700;cursor:pointer}.sel button:disabled{opacity:.35}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.t{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:10px 12px}.t small{display:block;font-size:12px;color:var(--mu)}.t b{font-size:18px;font-weight:700}
-.up{color:var(--ok)}.dn{color:var(--no)}
-svg{display:block;width:100%;height:auto;direction:ltr;touch-action:pan-y;user-select:none}
-.tip{min-height:42px;margin-top:6px;font-size:13px;color:var(--mu);text-align:center;line-height:1.7}.tip b{color:var(--tx)}
-.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dashed var(--ln);font-size:14px}.row:last-child{border:0}.row span{color:var(--mu)}.row b{font-weight:700}
-.hz{display:grid;grid-template-columns:70px 1fr 74px;gap:8px;align-items:center;font-size:12px;margin-bottom:7px}.hz i{display:block;height:10px;border-radius:5px;background:var(--ln)}.hz i u{display:block;height:10px;border-radius:5px;text-decoration:none}
-.don{display:flex;align-items:center;gap:14px}.don .c{flex:none;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center}.don .c div{width:66px;height:66px;border-radius:50%;background:var(--sf);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:18px}.don .c small{font-size:11px;color:var(--mu);font-weight:400}
+.brand{display:flex;align-items:center;gap:8px;font-family:"Reem Kufi",Cairo,sans-serif;font-size:16px;font-weight:600;color:var(--gd);line-height:1.3}.brand small{display:block;font-family:Cairo,sans-serif;font-size:12px;font-weight:600;color:var(--ok)}.brand img{width:38px;height:38px;border-radius:50%}
+.bk{padding:6px 14px;border-radius:999px;border:1px solid var(--gd);color:var(--gd);font-size:13px}
+h1{font-size:20px;font-weight:800;margin:16px 0 0}.sub{font-size:13px;color:var(--mu);margin-bottom:10px}
+.pill{display:flex;align-items:center;justify-content:space-between;gap:4px;background:var(--sf);border:1px solid var(--ln);border-radius:999px;padding:4px;margin:10px 0 12px}
+.pill button{width:34px;height:34px;border-radius:50%;border:0;background:transparent;color:var(--gd);font-size:20px;cursor:pointer}.pill button:disabled{opacity:.3}
+.pill select{flex:1;min-width:0;appearance:none;-webkit-appearance:none;background:transparent;border:0;text-align:center;text-align-last:center;font-size:14px;font-weight:700;padding:6px 0}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:14px;margin-bottom:12px}.card.gd{border-color:var(--gl);border-width:1.5px;box-shadow:0 0 18px rgba(201,162,39,.10)}
+h2{font-size:15px;font-weight:800;margin-bottom:10px}
+.big{font-size:32px;font-weight:800;line-height:1.2}.bdg{display:inline-flex;align-items:center;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px}.bdg.up{background:var(--okb)}.bdg.dn{background:var(--nob)}
+.up{color:var(--ok)}.dn{color:var(--no)}.mu{color:var(--mu)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}.g2 .card{margin:0;padding:12px}.g2 small{display:block;font-size:12px;color:var(--mu)}.g2 b{font-size:22px;font-weight:800;display:block;line-height:1.4}
+.row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--ln);font-size:14px}.row:last-child{border:0}.row span{color:var(--mu)}.row b{font-weight:700;text-align:left}
+.hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}.hd h2{margin:0}.seg{display:flex;gap:4px}.seg button{font-size:12px;padding:2px 10px;border-radius:12px;border:1px solid var(--ln);background:transparent;color:var(--mu);cursor:pointer}.seg button.on{background:var(--gd);color:#1b1710;border-color:var(--gd);font-weight:700}
+svg{display:block;width:100%;height:auto;direction:ltr}.tip{min-height:40px;margin-top:4px;font-size:13px;color:var(--mu);text-align:center;line-height:1.7}.tip b{color:var(--tx)}
+.sy{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--ln)}.sy:last-child{border:0}.sy .nm{flex:1;min-width:0}.sy b{font-size:15px;display:block;line-height:1.3}.sy small{font-size:12px;color:var(--mu)}.sy .v{text-align:left;font-weight:700;font-size:14px}
+.ic{flex:none;width:38px;height:38px;border-radius:50%;background:var(--cell);border:1px solid var(--ln);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;overflow:hidden;line-height:1}.ic.fl{font-size:12px;letter-spacing:-3px}
+.link{font-size:13px;color:var(--gd);font-weight:700;cursor:pointer;background:none;border:0}
+.hz{display:grid;grid-template-columns:62px 1fr 78px;gap:8px;align-items:center;font-size:12px;margin-bottom:9px}.hz i{display:block;height:9px;border-radius:5px;background:var(--ln)}.hz u{display:block;height:9px;border-radius:5px;text-decoration:none}
+.don{display:flex;align-items:center;gap:16px}.don .c{flex:none;width:100px;height:100px;border-radius:50%;display:flex;align-items:center;justify-content:center}.don .c div{width:68px;height:68px;border-radius:50%;background:var(--sf);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px}
 .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-left:6px}
-.risk{font-size:12px;color:var(--mu);background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:10px 12px;line-height:1.8;margin:6px 0 24px}
+.cw{display:flex;align-items:center;justify-content:space-between;gap:8px}.cw button{width:36px;height:36px;border-radius:10px;border:1px solid var(--ln);background:var(--cell);color:var(--gd);font-size:22px;line-height:1;cursor:pointer}.cw button:disabled{opacity:.3}.cw b{font-size:15px}
+.cs{display:flex;justify-content:center;gap:0;margin:10px auto 6px;background:var(--cell);border:1px solid var(--ln);border-radius:12px;padding:6px 12px;font-size:13px;width:max-content;max-width:100%}.cs span{padding:0 10px}.cs span+span{border-right:1px solid var(--ln)}
+.gw{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}.gh{font-size:10px;color:var(--mu);padding:4px 0}.cl{background:var(--cell);border-radius:10px;padding:5px 0;min-height:62px;min-width:0}.cl.e{background:transparent}.cl.we{opacity:.5}.dy{font-size:13px}.cn{font-size:10px;color:var(--mu)}.cv{font-size:10px;font-weight:800}.wt{grid-column:1/-1;font-size:11px;color:var(--mu);text-align:center;padding:1px 0 5px}
+.srch{display:flex;align-items:center;gap:8px;background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin-bottom:10px}.srch input{flex:1;border:0;background:transparent;outline:0;font-size:14px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:12px}.chips::-webkit-scrollbar{display:none}.chips button{flex:none;padding:6px 16px;border-radius:999px;border:1px solid var(--ln);background:var(--sf);cursor:pointer;font-size:13px}.chips button.on{background:var(--gd);border-color:var(--gd);color:#1b1710;font-weight:700}
+.dh{display:flex;align-items:center;gap:8px;font-weight:800;font-size:14px;margin:14px 0 8px}.dh i{width:10px;height:10px;border-radius:50%;background:var(--gd)}
+.tl{border-right:2px solid var(--ln);margin-right:4px;padding-right:12px}.tl .sy{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin-bottom:8px}
+.note{font-size:12px;color:var(--mu);line-height:1.8;margin:6px 0 12px}
+.acc{display:flex;align-items:center;gap:12px}.acc .av{width:52px;height:52px;border-radius:50%;background:var(--cell);border:1px solid var(--ln);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;color:var(--gd)}.acc small{display:block;color:var(--mu);font-size:12px}
 .msg{padding:40px 10px;text-align:center;color:var(--mu)}
-.hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}.hd h2{margin:0}.seg{display:flex;gap:4px}.seg button{font:inherit;font-size:12px;padding:3px 10px;border-radius:12px;border:1px solid var(--ln);background:transparent;color:var(--mu);cursor:pointer}.seg button.on{background:var(--gd);color:#1b1710;border-color:var(--gd);font-weight:700}
-.cw{display:flex;align-items:center;justify-content:space-between;gap:8px}.cw button{width:38px;height:38px;border-radius:10px;border:1px solid var(--ln);background:transparent;color:var(--gd);font-size:22px;line-height:1;cursor:pointer}.cw button:disabled{opacity:.3}.ct{text-align:center;font-size:13px;line-height:1.7}
-.gw{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:10px;text-align:center}.gh{font-size:10px;color:var(--mu)}.cl{background:var(--bg);border-radius:10px;padding:6px 0;min-width:0}.cl.we{opacity:.55}.dy{font-size:13px}.cn{font-size:10px;color:var(--mu)}.cv{font-size:10px;font-weight:700;min-height:15px}
+nav{position:fixed;bottom:0;right:0;left:0;z-index:40;background:var(--hd);border-top:1px solid var(--ln);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav .in{max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
+nav a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 7px;font-size:12px;color:var(--mu);border-top:3px solid transparent}nav a.on{color:var(--gd);border-top-color:var(--gd);font-weight:700}nav svg{width:24px;height:24px;direction:ltr}
+.risk{font-size:12px;color:var(--mu);background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:10px 12px;line-height:1.8;margin:6px 0 16px}
 </style>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="./"><img src="icon-192.png" alt="آفاق"><span>آفاق الوساطة المالية</span></a><a class="bk" href="./">← الرئيسية</a></div></header>
-<main class="wrap">
-<h1>التقارير الأسبوعية</h1>
-<div id="app"><p class="msg">جاري تحميل التقرير…</p></div>
-<p class="risk">تنبيه المخاطر: التداول ينطوي على مخاطر عالية وقد تخسر رأس مالك. النتائج السابقة لا تضمن نتائج مستقبلية، وهذه البيانات للاطلاع فقط وليست نصيحة استثمارية. التواريخ والأوقات بتوقيت خادم الوسيط.</p>
-</main>
+<header><div class="wrap"><a class="brand" href="./"><img src="icon-192.png" alt="آفاق"><div>آفاق الوساطة المالية<small id="acct"></small></div></a><a class="bk" href="./">الرئيسية ←</a></div></header>
+<main class="wrap" id="app"><p class="msg">جاري تحميل التقرير…</p></main>
+<nav><div class="in" id="nav"></div></nav>
 <script>
 (function(){
-var MO=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'],WD=['الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت','الأحد'],DAY=86400;
-var app=document.getElementById('app'),R,CUR='$',DG=2;
+var MO=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'],WM=['الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت','الأحد'],WS=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'],DAY=86400;
+var FL={EUR:'🇪🇺',USD:'🇺🇸',GBP:'🇬🇧',JPY:'🇯🇵',CHF:'🇨🇭',AUD:'🇦🇺',CAD:'🇨🇦',NZD:'🇳🇿'};
+var app=document.getElementById('app'),R,A,CUR='$',DG=2,bal=[],D={},days=[],W=[],S={},first=0,last=0,SEL='all',TAB='home',GR='d',CM=0,TF={q:'',f:'all'},LB=[];
+var TABS=[['home','الرئيسية','<path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/>'],['trades','الصفقات','<path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"/>'],['analysis','التحليل','<path d="M5 20V10M12 20V4M19 20v-7"/>'],['more','المزيد','<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>']];
 function p2(n){return n<10?'0'+n:''+n}
 function fd(t,tm){var d=new Date(t*1000),s=d.getUTCDate()+' '+MO[d.getUTCMonth()]+' '+d.getUTCFullYear();return tm?s+' — '+p2(d.getUTCHours())+':'+p2(d.getUTCMinutes()):s}
 function sd(t){var d=new Date(t*1000);return d.getUTCDate()+' '+MO[d.getUTCMonth()]}
-function mn(v){return (v<0?'-':'')+Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:DG,maximumFractionDigits:DG})+CUR}
+function fdl(t){var d=new Date(t*1000);return WS[d.getUTCDay()]+' '+d.getUTCDate()+' '+MO[d.getUTCMonth()]}
+function mn(v){return (v<0?'-':'')+CUR+Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:DG,maximumFractionDigits:DG})}
 function sg(v){return '<span class="'+(v>0?'up':v<0?'dn':'')+'">'+(v>0?'+':'')+mn(v)+'</span>'}
 function pc(v){return (v*100).toFixed(2)+'%'}
 function ht(s){var h=Math.floor(s/3600),m=Math.round(s%3600/60);return h?h+' س '+m+' د':m+' د'}
-function wdi(t){return (new Date(t*1000).getUTCDay()+6)%7}
 function mon(t){return Math.floor((t-345600)/(7*DAY))*7*DAY+345600}
+function ab(v){var a=Math.abs(v),t=a>=1000?(a/1000).toFixed(1)+'k':a<10?a.toFixed(1):''+Math.round(a);return (v>0?'+':v<0?'-':'')+t+CUR}
+function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function icon(s){
+ if(s==='XAUUSD')return '<span class="ic"><svg viewBox="0 0 30 30" style="width:28px"><circle cx="12" cy="14" r="8" fill="#e8b630" stroke="#a67c1a"/><circle cx="19" cy="17" r="8" fill="#f3cd55" stroke="#a67c1a"/></svg></span>';
+ if(s==='XAGUSD')return '<span class="ic"><svg viewBox="0 0 30 30" style="width:28px"><circle cx="12" cy="14" r="8" fill="#c9cfd6" stroke="#6d7782"/><circle cx="19" cy="17" r="8" fill="#e8ecf0" stroke="#6d7782"/></svg></span>';
+ if(/^BTC/.test(s))return '<span class="ic" style="background:#f7931a;color:#fff;font-size:18px">₿</span>';
+ var a=FL[s.slice(0,3)],b=FL[s.slice(3,6)];if(a&&b)return '<span class="ic fl">'+a+b+'</span>';
+ return '<span class="ic">'+esc(s.slice(0,2))+'</span>'}
 function load(){
  fetch('report.html?v='+Date.now()).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
-  var m=h.match(/window\.__report\s*=\s*(\{[\s\S]*?\});?\s*<\/script>/);if(!m)throw 0;R=JSON.parse(m[1]);build()
+  var m=h.match(/window\.__report\s*=\s*(\{[\s\S]*?\});?\s*<\/script>/);if(!m)throw 0;R=JSON.parse(m[1]);init()
  }).catch(function(){app.innerHTML='<p class="msg">لم يتم رفع تقرير بعد، أو تعذّر قراءته.</p>'})
 }
-function build(){
- var A=R.account||{};CUR=A.currency==='USD'||!A.currency?'$':' '+A.currency;DG=A.digits==null?2:A.digits;
- var bal=R.balance.chart.map(function(p){return {t:p.x,a:p.y[0],b:p.y[1]}}),coarse=(R.profitMoney.period||DAY)>DAY*2;
- var D={};function add(arr,k){(arr||[]).forEach(function(p){var o=D[p.x]||(D[p.x]={t:p.x,p:0,l:0,w:0,x:0,lg:0,sh:0});o[k]+=p.y[0]})}
+function init(){
+ A=R.account||{};var ac0=document.getElementById('acct');if(ac0)ac0.textContent='● '+(A.type==='demo'?'حساب تجريبي':A.type==='real'?'حساب حقيقي':'حساب');CUR=A.currency==='USD'||!A.currency?'$':A.currency+' ';DG=A.digits==null?2:A.digits;
+ bal=R.balance.chart.map(function(p){return {t:p.x,a:p.y[0],b:p.y[1]}});
+ function add(arr,k){(arr||[]).forEach(function(p){var o=D[p.x]||(D[p.x]={t:p.x,p:0,l:0,w:0,x:0,lg:0,sh:0});o[k]+=p.y[0]})}
  add(R.profitMoney.profit,'p');add(R.profitMoney.loss,'l');add(R.profitDeals.profit,'w');add(R.profitDeals.loss,'x');add(R.longShort.long,'lg');add(R.longShort.short,'sh');
- var days=Object.keys(D).map(function(k){return D[k]}).sort(function(a,b){return a.t-b.t});
- var first=bal.length?bal[0].t:(days[0]||{t:0}).t,last=bal.length?bal[bal.length-1].t:first,W=[];
- if(!coarse)for(var s=mon(last);s>=mon(first);s-=7*DAY)W.push(s);
- var typ=A.type==='demo'?'حساب تجريبي':A.type==='real'?'حساب حقيقي':'حساب';
- var o='<div class="card"><div class="acc"><span class="bdg">'+typ+'</span>'+(A.name?'<span>الاسم: <b>'+A.name+'</b></span>':'')+(A.account?'<span>رقم الحساب: <b>'+A.account+'</b></span>':'')+(A.broker?'<span>الشركة: <b>'+A.broker+'</b></span>':'')+'<span>آخر تحديث: <b>'+fd(last,1)+'</b></span></div></div>';
- o+='<div class="sel"><button id="pv">السابق</button><select id="wk"><option value="all">كل الفترة (من إنشاء الحساب)</option>'+W.map(function(s,i){return '<option value="'+i+'">'+sd(s)+' – '+fd(s+6*DAY)+(i===0?' (الأحدث)':'')+(i===W.length-1?' (أول أسبوع)':'')+'</option>'}).join('')+'</select><button id="nx">التالي</button></div><div id="out"></div>';
- app.innerHTML=o;var wk=document.getElementById('wk'),pv=document.getElementById('pv'),nx=document.getElementById('nx');
- if(!W.length){pv.style.display=nx.style.display='none'}
- var LB=[],GR='d';
- function draw(){
-  var v=wk.value,a=-1e12,b=1e12,lbl='كل الفترة';if(v!=='all'){a=W[+v];b=a+7*DAY;lbl=sd(a)+' – '+fd(a+6*DAY)}
-  var ds=days.filter(function(d){return d.t>=a&&d.t<b}),bp=bal.filter(function(p){return p.t>=a&&p.t<b}),pre=null;
-  bal.forEach(function(p){if(p.t<a)pre=p});if(pre&&v!=='all')bp.unshift({t:a,a:pre.a,b:pre.b});while(bp.length>1&&bp[0].a===0&&bp[0].b===0)bp.shift();
-  var pr=0,ls=0,w=0,x=0,lg=0,sh=0,bd=null,wd=null;ds.forEach(function(d){pr+=d.p;ls+=d.l;w+=d.w;x+=d.x;lg+=d.lg;sh+=d.sh;var n=d.p+d.l;if(d.w+d.x){if(!bd||n>bd.n)bd={t:d.t,n:n};if(!wd||n<wd.n)wd={t:d.t,n:n}}});
-  var net=pr+ls,tr=w+x,wr=tr?w/tr:0,s0=bp.length?bp[0].a:0,s1=bp.length?bp[bp.length-1].a:0;
-  var h='<h2>ملخص: '+lbl+'</h2><div class="g2"><div class="t"><small>صافي الربح</small><b>'+sg(net)+'</b></div><div class="t"><small>عدد الصفقات</small><b>'+tr+'</b></div><div class="t"><small>صفقات رابحة / خاسرة</small><b>'+w+' / '+x+'</b></div><div class="t"><small>نسبة الرابحة</small><b>'+(tr?(wr*100).toFixed(1)+'%':'—')+'</b></div><div class="t"><small>رصيد البداية</small><b>'+(bp.length?mn(s0):'—')+'</b></div><div class="t"><small>رصيد النهاية</small><b>'+(bp.length?mn(s1):'—')+'</b></div>'+(bd&&tr?'<div class="t"><small>أفضل يوم</small><b>'+sg(bd.n)+'</b><small>'+sd(bd.t)+'</small></div>':'')+(wd&&wd.n<0?'<div class="t"><small>أسوأ يوم</small><b>'+sg(wd.n)+'</b><small>'+sd(wd.t)+'</small></div>':'')+'</div>';
-  h+='<div class="card" style="margin-top:12px"><div class="hd"><h2>الرصيد والقيمة الحالية</h2><div class="seg" id="gr"><button data-g="d">يومي</button><button data-g="w">أسبوعي</button><button data-g="m">شهري</button></div></div><div id="c1"></div><p class="tip" id="t1">المس الرسم لتظهر التفاصيل</p></div>';
-  h+='<div class="card" id="calc"></div>';
-  h+='<div class="card"><h2>الصفقات الرابحة والخاسرة</h2><div class="don"><div class="c" style="background:'+(tr?'conic-gradient(var(--ok) 0 '+(wr*100)+'%,var(--no) '+(wr*100)+'% 100%)':'var(--ln)')+'"><div>'+(tr?Math.round(wr*100)+'%':'—')+'<small>رابحة</small></div></div><div style="flex:1;font-size:14px;line-height:2.1"><div><i class="dot" style="background:var(--ok)"></i>رابحة: '+w+'</div><div><i class="dot" style="background:var(--no)"></i>خاسرة: '+x+'</div><div style="color:var(--mu)">الإجمالي: '+tr+'</div></div></div></div>';
-  h+='<div class="card"><h2>شراء مقابل بيع (عدد الصفقات)</h2>'+(lg+sh?'<div style="display:flex;height:12px;border-radius:6px;overflow:hidden"><div style="width:'+lg/(lg+sh)*100+'%;background:var(--gd)"></div><div style="flex:1;background:var(--ln)"></div></div><div class="row" style="border:0"><span>شراء: <b>'+lg+'</b></span><span>بيع: <b>'+sh+'</b></span></div>':'<p class="msg" style="padding:8px">لا صفقات في هذه الفترة</p>')+'</div>';
-  h+='<div class="card"><h2>صافي الربح حسب يوم الأسبوع</h2><div id="c3"></div></div>';
-  document.getElementById('out').innerHTML=h+all();
-  LB=bp;var gb=document.querySelectorAll('#gr button');gb.forEach(function(b){b.className=b.dataset.g===GR?'on':'';b.onclick=function(){GR=b.dataset.g;gb.forEach(function(x){x.className=x.dataset.g===GR?'on':''});line()}});line();cal();wdays(ds);
-  pv.disabled=v==='all'||+v>=W.length-1;nx.disabled=v==='all'||+v<=0;
- }
- function all(){
-  var S=R.summaryIndicators||{},L=R.longShortIndicators||{},K=R.risksIndicators||{},T=R.symbolsTotal&&R.symbolsTotal.total||[];
-  var c=function(a,i){return a&&a[i]!=null?a[i]:0};
-  var h='<div class="card"><h2>مؤشرات الحساب كاملة (من إنشاء الحساب)</h2>'+
-   '<div class="row"><span>النمو</span><b>'+pc(R.growth.growth)+'</b></div>'+
-   '<div class="row"><span>أقصى تراجع</span><b>'+pc(S.drawdown||0)+'</b></div>'+
-   '<div class="row"><span>معامل الربح</span><b>'+(S.profit_factor>=0?S.profit_factor.toFixed(2):'—')+'</b></div>'+
-   '<div class="row"><span>نسبة شارب</span><b>'+(+S.sharp_ratio).toFixed(2)+'</b></div>'+
-   '<div class="row"><span>معامل الاسترداد</span><b>'+(+S.recovery_factor).toFixed(2)+'</b></div>'+
-   '<div class="row"><span>أقصى حمل على الإيداع</span><b>'+pc(S.deposit_load||0)+'</b></div>'+
-   '<div class="row"><span>صفقات أسبوعياً (متوسط)</span><b>'+S.trades_per_week+'</b></div>'+
-   '<div class="row"><span>متوسط مدة الصفقة</span><b>'+ht(S.hold_time||0)+'</b></div>'+
-   '<div class="row"><span>أطول سلسلة رابحة</span><b>'+c(K.max_consecutive_trades,0)+' صفقة ('+sg(c(K.max_consecutive_profit,0))+')</b></div>'+
-   '<div class="row"><span>أطول سلسلة خاسرة</span><b>'+c(K.max_consecutive_trades,1)+' صفقة ('+sg(c(K.max_consecutive_profit,1))+')</b></div></div>';
-  h+='<div class="card"><h2>الشراء والبيع (كل الفترة)</h2>'+[['شراء',0],['بيع',1]].map(function(k){var i=k[1];return '<div class="row"><span>'+k[0]+': '+c(L.trades,i)+' صفقة، رابحة '+c(L.win_trades,i)+'</span><b>'+sg(c(L.netto_pl,i))+'</b></div>'}).join('')+'</div>';
-  if(T.length){var mx=Math.max.apply(0,T.map(function(r){return Math.abs(r[1])}))||1;T=T.slice().sort(function(a,b){return b[1]-a[1]});
-   h+='<div class="card"><h2>الربح حسب الرمز (كل الفترة)</h2>'+T.map(function(r){return '<div class="hz"><span>'+r[0]+'</span><i><u style="width:'+Math.max(3,Math.abs(r[1])/mx*100)+'%;background:var(--'+(r[1]<0?'no':'ok')+')"></u></i><span style="text-align:left">'+sg(r[1])+' · '+r[2]+'</span></div>'}).join('')+'</div>'}
-  return h;
- }
- function line(){
-  var box=document.getElementById('c1'),tip=document.getElementById('t1'),P=LB.slice();
-  if(GR!=='d'){var m={},ks=[];P.forEach(function(p){var d=new Date(p.t*1000),k=GR==='w'?mon(p.t):Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),1)/1000;if(!(k in m))ks.push(k);m[k]=p});P=ks.map(function(k){return m[k]})}
-  if(P.length<2){box.innerHTML='<p class="msg" style="padding:14px">لا توجد بيانات كافية لهذا العرض في هذه الفترة</p>';tip.textContent='';return}
-  tip.textContent='المس الرسم لتظهر التفاصيل';
-  var Wd=340,H=180,L=6,Rr=6,T=10,B=24,t0=P[0].t,t1=P[P.length-1].t,vs=[];P.forEach(function(p){vs.push(p.a,p.b)});
-  var lo=Math.min.apply(0,vs),hi=Math.max.apply(0,vs);if(hi===lo){hi+=1;lo-=1}var pad=(hi-lo)*.08;lo-=pad;hi+=pad;
-  function X(t){return L+(t-t0)/((t1-t0)||1)*(Wd-L-Rr)}function Y(v){return T+(1-(v-lo)/(hi-lo))*(H-T-B)}
-  var ln=P.map(function(p,i){return (i?'L':'M')+X(p.t).toFixed(1)+' '+Y(p.a).toFixed(1)}).join(''),
-      eq=P.map(function(p,i){return (i?'L':'M')+X(p.t).toFixed(1)+' '+Y(p.b).toFixed(1)}).join(''),gy=H-B,g='',lb='',pm=-1;
-  for(var q=0;q<3;q++){var yy=T+q*(H-T-B)/2;g+='<line x1="'+L+'" x2="'+(Wd-Rr)+'" y1="'+yy+'" y2="'+yy+'" stroke="var(--ln)" stroke-width=".7"/>'}
-  P.forEach(function(p){var mo=new Date(p.t*1000).getUTCMonth();if(mo!==pm){pm=mo;lb+='<text x="'+Math.min(Wd-18,Math.max(18,X(p.t)))+'" y="'+(H-6)+'" font-size="10" fill="var(--mu)" text-anchor="middle">'+MO[mo]+'</text>'}});
-  box.innerHTML='<svg viewBox="0 0 '+Wd+' '+H+'" role="img" aria-label="الرصيد والقيمة الحالية">'+g+'<path d="'+ln+'L'+X(t1).toFixed(1)+' '+gy+'L'+X(t0).toFixed(1)+' '+gy+'Z" fill="var(--gd)" fill-opacity=".16"/><path d="'+eq+'" fill="none" stroke="var(--mu)" stroke-width="1.4" stroke-dasharray="4 3"/><path d="'+ln+'" fill="none" stroke="var(--gd)" stroke-width="2.4" stroke-linejoin="round"/>'+lb+'<g id="ch" style="display:none"><line id="cv" y1="'+T+'" y2="'+gy+'" stroke="var(--tx)" stroke-width=".8"/><line id="chh" x1="'+L+'" x2="'+(Wd-Rr)+'" stroke="var(--tx)" stroke-width=".8"/><circle id="cc" r="4" fill="var(--gd)" stroke="var(--sf)" stroke-width="1.5"/></g></svg>';
-  var svg=box.firstChild;function mv(e){var r=svg.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*Wd,bi=0,bd=1e9;P.forEach(function(p,i){var d=Math.abs(X(p.t)-x);if(d<bd){bd=d;bi=i}});var p=P[bi],px=X(p.t),py=Y(p.a);
-   document.getElementById('ch').style.display='';var v=document.getElementById('cv');v.setAttribute('x1',px);v.setAttribute('x2',px);var h=document.getElementById('chh');h.setAttribute('y1',py);h.setAttribute('y2',py);var c=document.getElementById('cc');c.setAttribute('cx',px);c.setAttribute('cy',py);
-   tip.innerHTML='<b>'+fd(p.t,1)+'</b><br>الرصيد: <b>'+mn(p.a)+'</b> · القيمة الحالية: <b>'+mn(p.b)+'</b>'}
-  svg.addEventListener('pointerdown',mv);svg.addEventListener('pointermove',function(e){if(e.pressure>0||e.buttons)mv(e)});
- }
- function ab(v){var a=Math.abs(v),t=a>=1000?(a/1000).toFixed(1)+'k':a<10?a.toFixed(1):''+Math.round(a);return (v>0?'+':v<0?'-':'')+t+(CUR==='$'?'$':'')}
- function cal(){
-  var el=document.getElementById('calc');
-  if(!W.length){el.innerHTML='<p class="msg" style="padding:10px">التقويم غير متاح لهذا التقرير</p>';return}
-  var i=wk.value==='all'?0:+wk.value,s=W[i],tot=0,cnt=0,cells='',hd='';
-  for(var k=0;k<7;k++){hd+='<div class="gh">'+WD[k]+'</div>';var t=s+k*DAY,d=D[t],n=d?d.w+d.x:0,v=d?d.p+d.l:0,we=k>4;tot+=v;cnt+=n;
-   var inn=n?'<div class="cn">'+n+' صفقة</div><div class="cv '+(v>=0?'up':'dn')+'">'+ab(v)+'</div>':'<div class="cn">'+(we?'عطلة':t>last?'':'—')+'</div><div class="cv">&nbsp;</div>';
-   cells+='<div class="cl'+(we&&!n?' we':'')+'"><div class="dy">'+new Date(t*1000).getUTCDate()+'</div>'+inn+'</div>'}
-  el.innerHTML='<div class="cw"><button id="cp" aria-label="الأسبوع السابق">›</button><div class="ct"><b>'+sd(s)+' – '+fd(s+6*DAY)+'</b><br>ربح الأسبوع: '+sg(tot)+' · '+cnt+' صفقة</div><button id="cx" aria-label="الأسبوع التالي">‹</button></div><div class="gw">'+hd+cells+'</div>';
-  var cp=document.getElementById('cp'),cx=document.getElementById('cx');cp.disabled=i>=W.length-1;cx.disabled=wk.value==='all'||i<=0;
-  cp.onclick=function(){wk.value=String(i+1);draw()};cx.onclick=function(){wk.value=String(i-1);draw()};
- }
- function wdays(ds){
-  var a=[0,0,0,0,0,0,0];ds.forEach(function(d){a[wdi(d.t)]+=d.p+d.l});var mx=Math.max.apply(0,a.map(Math.abs))||1;
-  document.getElementById('c3').innerHTML=a.map(function(v,i){return '<div class="hz"><span>'+WD[i]+'</span><i><u style="width:'+(v?Math.max(3,Math.abs(v)/mx*100):0)+'%;background:var(--'+(v<0?'no':'ok')+')"></u></i><span style="text-align:left">'+(v?sg(v):'—')+'</span></div>'}).join('');
- }
- wk.onchange=draw;pv.onclick=function(){wk.value=wk.value==='all'?'0':String(+wk.value+1);draw()};nx.onclick=function(){wk.value=String(+wk.value-1);draw()};
- draw();
+ days=Object.keys(D).map(function(k){return D[k]}).sort(function(a,b){return a.t-b.t});
+ ((R.symbolMoney||{}).chart||[]).forEach(function(e){var prev=0;(e[1]||[]).forEach(function(p){var dv=p.y[0]-prev;prev=p.y[0];if(Math.abs(dv)>1e-9){var o=(S[e[0]]=S[e[0]]||{})[p.x]=(S[e[0]][p.x]||{n:0,v:0});o.v+=dv}})});
+ ((R.symbolDeals||{}).chart||[]).forEach(function(e){(e[1]||[]).forEach(function(p){if(p.y[0]){var o=(S[e[0]]=S[e[0]]||{})[p.x]=(S[e[0]][p.x]||{n:0,v:0});o.n+=p.y[0]}})});
+ first=bal.length?bal[0].t:(days[0]||{t:0}).t;last=bal.length?bal[bal.length-1].t:first;
+ var coarse=(R.profitMoney.period||DAY)>DAY*2;if(!coarse)for(var s=mon(last);s>=mon(first);s-=7*DAY)W.push(s);
+ var ld=new Date(last*1000);CM=Date.UTC(ld.getUTCFullYear(),ld.getUTCMonth(),1)/1000;
+ document.getElementById('nav').innerHTML=TABS.map(function(t){return '<a href="#'+t[0]+'" data-t="'+t[0]+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'+t[2]+'</svg>'+t[1]+'</a>'}).join('');
+ addEventListener('hashchange',route);route();
 }
+function route(){var h=location.hash.slice(1);TAB=TABS.some(function(t){return t[0]===h})?h:'home';document.querySelectorAll('nav a').forEach(function(a){a.className=a.dataset.t===TAB?'on':''});draw();scrollTo(0,0)}
+function per(){
+ var a=-1e12,b=1e12,lbl='كل الفترة';if(SEL!=='all'){a=W[SEL];b=a+7*DAY;lbl=sd(a)+' – '+fd(a+6*DAY)}
+ var ds=days.filter(function(d){return d.t>=a&&d.t<b}),bp=bal.filter(function(p){return p.t>=a&&p.t<b}),pre=null;
+ bal.forEach(function(p){if(p.t<a)pre=p});if(pre&&SEL!=='all')bp.unshift({t:a,a:pre.a,b:pre.b});while(bp.length>1&&bp[0].a===0&&bp[0].b===0)bp.shift();
+ var o={a:a,b:b,lbl:lbl,ds:ds,bp:bp,p:0,l:0,w:0,x:0,lg:0,sh:0,best:null,worst:null};
+ ds.forEach(function(d){o.p+=d.p;o.l+=d.l;o.w+=d.w;o.x+=d.x;o.lg+=d.lg;o.sh+=d.sh;var n=d.p+d.l;if(d.w+d.x){if(!o.best||n>o.best.n)o.best={t:d.t,n:n};if(!o.worst||n<o.worst.n)o.worst={t:d.t,n:n}}});
+ o.net=o.p+o.l;o.tr=o.w+o.x;o.wr=o.tr?o.w/o.tr:0;o.s0=bp.length?bp[0].a:0;o.s1=bp.length?bp[bp.length-1].a:0;
+ o.gr=SEL==='all'?R.growth.growth:(o.s0>0?o.net/o.s0:0);
+ var sy={};Object.keys(S).forEach(function(k){Object.keys(S[k]).forEach(function(t){if(+t>=a&&+t<b){var r=sy[k]=sy[k]||{s:k,n:0,v:0};r.n+=S[k][t].n;r.v+=S[k][t].v}})});
+ o.sy=Object.keys(sy).map(function(k){return sy[k]}).sort(function(x,y){return y.v-x.v});return o}
+function pill(){
+ var o='<option value="all"'+(SEL==='all'?' selected':'')+'>كل الفترة (من إنشاء الحساب)</option>'+W.map(function(s,i){return '<option value="'+i+'"'+(SEL===i?' selected':'')+'>'+sd(s)+' – '+fd(s+6*DAY)+(i===0?' (الأحدث)':'')+(i===W.length-1?' (أول أسبوع)':'')+'</option>'}).join('');
+ if(!W.length)return '';var i=SEL==='all'?-1:SEL;
+ return '<div class="pill"><button data-g="1"'+(i>=W.length-1?' disabled':'')+' aria-label="الأسبوع السابق">›</button><select id="ps">'+o+'</select><button data-g="-1"'+(SEL==='all'||i<=0?' disabled':'')+' aria-label="الأسبوع التالي">‹</button></div>'}
+function hookPill(){
+ var s=document.getElementById('ps');if(!s)return;
+ s.onchange=function(){SEL=s.value==='all'?'all':+s.value;draw()};
+ document.querySelectorAll('.pill button').forEach(function(b){b.onclick=function(){var g=+b.dataset.g;SEL=SEL==='all'?(g>0?0:'all'):SEL+g;draw()}})}
+function draw(){
+ var P=per(),h='';
+ if(TAB==='home')h=home(P);else if(TAB==='trades')h=trades(P);else if(TAB==='analysis')h=analysis(P);else h=more();
+ app.innerHTML=h;var ac=document.getElementById('acct');if(ac)ac.textContent='● '+(A.type==='demo'?'حساب تجريبي':A.type==='real'?'حساب حقيقي':'حساب');hookPill();
+ if(TAB==='home')homeHooks(P);if(TAB==='trades')tradesHooks(P);if(TAB==='analysis')calHooks(P)}
+function symRows(list,lim){return list.slice(0,lim||99).map(function(r){return '<div class="sy">'+icon(r.s)+'<div class="nm"><b>'+esc(r.s)+'</b><small>'+r.n+' صفقات</small></div><div class="v">'+sg(r.v)+'</div><span class="bdg '+(r.v>=0?'up':'dn')+'">'+(r.v>=0?'رابحة':'خاسرة')+'</span></div>'}).join('')}
+function home(P){
+ var up=P.net>=0;
+ return '<h1>الرئيسية</h1><p class="sub">ملخص الأداء والصفقات</p>'+pill()+
+ '<div class="card gd"><div style="font-weight:800;font-size:16px">إجمالي الرصيد</div><div class="mu" style="font-size:12px">رصيد النهاية</div><div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0"><span class="bdg '+(up?'up':'dn')+'">'+(up?'+':'')+(P.gr*100).toFixed(1)+'% ('+(up?'+':'-')+CUR+Math.abs(P.net).toFixed(DG)+')</span><span class="big '+(up?'up':'dn')+'">'+(P.bp.length?mn(P.s1):'—')+'</span></div><div class="mu" style="font-size:12px">'+(SEL==='all'?'الرصيد الابتدائي':'رصيد بداية الفترة')+': '+(P.bp.length?mn(P.s0):'—')+'</div></div>'+
+ '<div class="g2"><div class="card"><small>نسبة النجاح</small><b>'+(P.tr?(P.wr*100).toFixed(1)+'%':'—')+'</b><small>'+P.w+' رابحة / '+P.x+' خاسرة</small></div><div class="card"><small>عدد الصفقات</small><b>'+P.tr+'</b></div><div class="card"><small>صفقات شراء / بيع</small><b>'+P.lg+' شراء / '+P.sh+' بيع</b></div><div class="card"><small>أفضل يوم</small><b class="up">'+(P.best&&P.best.n>0?'+'+mn(P.best.n):'—')+'</b><small>'+(P.best&&P.best.n>0?fdl(P.best.t):'')+'</small></div></div>'+
+ '<div class="card"><div class="hd"><h2>تطور المحفظة</h2><div class="seg" id="gr"><button data-g="d">يومي</button><button data-g="w">أسبوعي</button><button data-g="m">شهري</button></div></div><div id="c1"></div><p class="tip" id="t1"></p></div>'+
+ '<div class="card"><div class="hd"><h2>نتائج الرموز</h2><button class="link" id="all">عرض الكل</button></div>'+(P.sy.length?symRows(P.sy,5):'<p class="msg" style="padding:14px">لا صفقات في هذه الفترة</p>')+'</div>'}
+function homeHooks(P){
+ LB=P.bp;var gb=document.querySelectorAll('#gr button');gb.forEach(function(b){b.className=b.dataset.g===GR?'on':'';b.onclick=function(){GR=b.dataset.g;gb.forEach(function(x){x.className=x.dataset.g===GR?'on':''});chart()}});chart();
+ document.getElementById('all').onclick=function(){location.hash='trades'}}
+function chart(){
+ var box=document.getElementById('c1'),tip=document.getElementById('t1'),Q=LB.slice();
+ if(GR!=='d'){var m={},ks=[];Q.forEach(function(p){var d=new Date(p.t*1000),k=GR==='w'?mon(p.t):Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),1)/1000;if(!(k in m))ks.push(k);m[k]=p});Q=ks.map(function(k){return m[k]})}
+ if(Q.length<2){box.innerHTML='<p class="msg" style="padding:14px">لا توجد بيانات كافية لهذا العرض في هذه الفترة</p>';tip.textContent='';return}
+ tip.textContent='اضغط على نقطة لتظهر التفاصيل';
+ var Wd=340,H=190,L=46,Rr=10,T=14,B=24,t0=Q[0].t,t1=Q[Q.length-1].t,vs=[];Q.forEach(function(p){vs.push(p.a)});
+ var lo=Math.min.apply(0,vs),hi=Math.max.apply(0,vs);if(hi===lo){hi+=1;lo-=1}var pad=(hi-lo)*.1;lo-=pad;hi+=pad;
+ function X(t){return L+(t-t0)/((t1-t0)||1)*(Wd-L-Rr)}function Y(v){return T+(1-(v-lo)/(hi-lo))*(H-T-B)}
+ var ln=Q.map(function(p,i){return (i?'L':'M')+X(p.t).toFixed(1)+' '+Y(p.a).toFixed(1)}).join(''),gy=H-B,g='',lb='',pm=-1;
+ for(var q=0;q<4;q++){var v=hi-q*(hi-lo)/3,yy=Y(v);g+='<line x1="'+L+'" x2="'+(Wd-Rr)+'" y1="'+yy+'" y2="'+yy+'" stroke="var(--ln)" stroke-width=".7"/><text x="'+(L-5)+'" y="'+(yy+3)+'" font-size="9" fill="var(--mu)" text-anchor="end">'+CUR+Math.round(v).toLocaleString('en-US')+'</text>'}
+ Q.forEach(function(p){var mo=new Date(p.t*1000).getUTCMonth();if(mo!==pm){pm=mo;lb+='<text x="'+Math.min(Wd-16,Math.max(L+4,X(p.t)))+'" y="'+(H-6)+'" font-size="10" fill="var(--mu)" text-anchor="middle">'+MO[mo]+'</text>'}});
+ var lp=Q[Q.length-1];
+ box.innerHTML='<svg viewBox="0 0 '+Wd+' '+H+'" role="img" aria-label="تطور المحفظة">'+g+'<defs><linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--cl);stop-opacity:.38"/><stop offset="1" style="stop-color:var(--cl);stop-opacity:0"/></linearGradient></defs><path d="'+ln+'L'+X(t1).toFixed(1)+' '+gy+'L'+X(t0).toFixed(1)+' '+gy+'Z" fill="url(#gf)"/><path d="'+ln+'" fill="none" stroke="var(--cl)" stroke-width="2.4" stroke-linejoin="round"/>'+lb+'<circle cx="'+X(lp.t)+'" cy="'+Y(lp.a)+'" r="3.5" fill="var(--cl)"/><text x="'+(Wd-Rr)+'" y="'+(Y(lp.a)-8)+'" font-size="10" font-weight="700" fill="var(--tx)" text-anchor="end">'+CUR+lp.a.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</text><g id="ch" style="display:none"><line id="cv" y1="'+T+'" y2="'+gy+'" stroke="var(--tx)" stroke-width=".8"/><line id="chh" x1="'+L+'" x2="'+(Wd-Rr)+'" stroke="var(--tx)" stroke-width=".8"/><circle id="cc" r="4.5" fill="var(--cl)" stroke="var(--sf)" stroke-width="1.5"/></g></svg>';
+ var svg=box.firstChild;svg.addEventListener('click',function(e){var r=svg.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*Wd,bi=0,bd=1e9;Q.forEach(function(p,i){var d=Math.abs(X(p.t)-x);if(d<bd){bd=d;bi=i}});var p=Q[bi],px=X(p.t),py=Y(p.a);
+  document.getElementById('ch').style.display='';var v=document.getElementById('cv');v.setAttribute('x1',px);v.setAttribute('x2',px);var h=document.getElementById('chh');h.setAttribute('y1',py);h.setAttribute('y2',py);var c=document.getElementById('cc');c.setAttribute('cx',px);c.setAttribute('cy',py);
+  tip.innerHTML='<b>'+fd(p.t,1)+'</b><br>الرصيد: <b>'+mn(p.a)+'</b> · القيمة الحالية: <b>'+mn(p.b)+'</b>'})}
+function trades(P){
+ var chips=['all','win','loss'].concat(P.sy.map(function(r){return r.s}));
+ var nm={all:'الكل',win:'رابحة',loss:'خاسرة'};
+ return '<h1>سجل الصفقات</h1>'+pill()+'<div class="card gd"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><div><small class="mu">صافي الأرباح</small><div class="big '+(P.net>=0?'up':'dn')+'" style="font-size:26px">'+(P.net>0?'+':'')+mn(P.net)+'</div></div><div style="text-align:center"><small class="mu">نسبة النجاح</small><div style="font-weight:800;font-size:20px">'+(P.tr?(P.wr*100).toFixed(1)+'%':'—')+'</div><small class="mu">'+P.w+' رابحة / '+P.x+' خاسرة</small></div><div style="text-align:center"><small class="mu">الصفقات</small><div style="font-weight:800;font-size:20px">'+P.tr+'</div></div></div></div>'+
+ '<div class="srch"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="width:20px;color:var(--mu)"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" placeholder="ابحث عن رمز" value="'+esc(TF.q)+'" autocomplete="off"></div>'+
+ '<div class="chips" id="fc">'+chips.map(function(c){return '<button data-f="'+esc(c)+'" class="'+(TF.f===c?'on':'')+'">'+esc(nm[c]||c)+'</button>'}).join('')+'</div><h2 id="th">سجل الصفقات — '+P.lbl+'</h2><div id="tl"></div>'+
+ '<p class="note">التقرير لا يتضمن أسعار الدخول والخروج ولا أوقات الصفقات، لذلك تُعرض النتائج مجمّعة لكل يوم ورمز.</p>'}
+function tradesHooks(P){
+ function list(){
+  var byDay={};Object.keys(S).forEach(function(k){Object.keys(S[k]).forEach(function(t){t=+t;if(t>=P.a&&t<P.b){var r=S[k][t];if(!r.n&&!r.v)return;if(TF.q&&k.toLowerCase().indexOf(TF.q.toLowerCase())<0)return;if(TF.f==='win'&&r.v<0)return;if(TF.f==='loss'&&r.v>=0)return;if(TF.f!=='all'&&TF.f!=='win'&&TF.f!=='loss'&&TF.f!==k)return;(byDay[t]=byDay[t]||[]).push({s:k,n:r.n,v:r.v})}})});
+  var ts=Object.keys(byDay).map(Number).sort(function(a,b){return b-a});
+  document.getElementById('tl').innerHTML=ts.length?ts.map(function(t){return '<div class="dh"><i></i>'+fdl(t)+'</div><div class="tl">'+symRows(byDay[t].sort(function(a,b){return b.v-a.v}))+'</div>'}).join(''):'<p class="msg" style="padding:20px">لا توجد نتائج مطابقة</p>'}
+ document.getElementById('q').oninput=function(){TF.q=this.value.trim();list()};
+ document.querySelectorAll('#fc button').forEach(function(b){b.onclick=function(){TF.f=b.dataset.f;document.querySelectorAll('#fc button').forEach(function(x){x.className=x.dataset.f===TF.f?'on':''});list()}});list()}
+function analysis(P){
+ var aw=P.w?P.p/P.w:0,al=P.x?P.l/P.x:0,pf=P.l<0?P.p/-P.l:null,mx=Math.max.apply(0,P.sy.map(function(r){return Math.abs(r.v)}))||1,tot=P.lg+P.sh,
+ wk=[0,0,0,0,0,0,0],wc=[0,0,0,0,0,0,0];P.ds.forEach(function(d){var i=(new Date(d.t*1000).getUTCDay()+6)%7;wk[i]+=d.p+d.l;wc[i]+=d.w+d.x});var wm=Math.max.apply(0,wk.map(Math.abs))||1;
+ return '<h1>التحليل الأسبوعي والأداء</h1>'+pill()+
+ '<div class="card"><h2>تحليل الربح والخسارة</h2><div class="mu" style="font-size:13px">صافي الأرباح</div><div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px"><span class="bdg '+(P.net>=0?'up':'dn')+'">'+(P.net>=0?'+':'')+(P.gr*100).toFixed(1)+'%</span><span class="big '+(P.net>=0?'up':'dn')+'">'+(P.net>0?'+':'')+mn(P.net)+'</span></div>'+
+ '<div class="row"><span>نسبة النجاح</span><b>'+(P.tr?(P.wr*100).toFixed(1)+'%':'—')+'</b></div><div class="row"><span>رابحة / خاسرة</span><b>'+P.w+' / '+P.x+'</b></div><div class="row"><span>معدل الربح</span><b class="up">'+(P.w?mn(aw):'—')+'</b></div><div class="row"><span>معدل الخسارة</span><b class="dn">'+(P.x?mn(al):'—')+'</b></div><div class="row"><span>عامل الربح</span><b>'+(pf!==null?pf.toFixed(2):'—')+'</b></div></div>'+
+ '<div class="card" id="calc"></div>'+
+ '<div class="card"><h2>توزيع الأرباح حسب الرموز</h2>'+(P.sy.length?P.sy.map(function(r){return '<div class="hz"><span>'+esc(r.s)+'</span><i><u style="width:'+Math.max(3,Math.abs(r.v)/mx*100)+'%;background:var(--'+(r.v<0?'no':'ok')+')"></u></i><span style="text-align:left"><b class="'+(r.v<0?'dn':'up')+'">'+(r.v>0?'+':'')+mn(r.v)+'</b><br><small class="mu">'+r.n+' صفقات</small></span></div>'}).join(''):'<p class="msg" style="padding:14px">لا صفقات في هذه الفترة</p>')+'</div>'+
+ '<div class="card"><h2>توزيع الصفقات والاتجاه</h2><div class="don"><div class="c" style="background:'+(P.tr?'conic-gradient(var(--ok) 0 '+(P.wr*100)+'%,var(--no) '+(P.wr*100)+'% 100%)':'var(--ln)')+'"><div>'+(P.tr?(P.wr*100).toFixed(1)+'%':'—')+'</div></div><div style="flex:1;font-size:14px;line-height:2.1"><div><i class="dot" style="background:var(--ok)"></i>رابحة: '+P.w+'</div><div><i class="dot" style="background:var(--no)"></i>خاسرة: '+P.x+'</div></div></div>'+
+ '<h2 style="margin-top:14px">شراء مقابل بيع</h2>'+(tot?'<div style="display:flex;height:12px;border-radius:6px;overflow:hidden"><div style="width:'+P.lg/tot*100+'%;background:var(--gd)"></div><div style="flex:1;background:var(--ln)"></div></div><div class="row" style="border:0"><span>شراء: <b>'+P.lg+'</b> ('+Math.round(P.lg/tot*100)+'%)</span><span>بيع: <b>'+P.sh+'</b> ('+Math.round(P.sh/tot*100)+'%)</span></div>':'<p class="mu" style="font-size:13px">لا صفقات</p>')+'</div>'+
+ '<div class="card"><h2>تحليل الأيام</h2>'+wk.map(function(v,i){var we=i>4;return '<div class="hz" style="grid-template-columns:62px 1fr 80px"><span>'+WM[i]+'</span><i><u style="width:'+(wc[i]?Math.max(3,Math.abs(v)/wm*100):0)+'%;background:var(--'+(v<0?'no':'ok')+')"></u></i><span style="text-align:left">'+(wc[i]?'<b class="'+(v<0?'dn':'up')+'">'+(v>0?'+':'')+mn(v)+'</b>':(we?'عطلة':'—'))+'</span></div>'}).join('')+'</div>'}
+function calHooks(){
+ var el=document.getElementById('calc'),mi=[],f=new Date(first*1000),l=new Date(last*1000);
+ for(var m=Date.UTC(f.getUTCFullYear(),f.getUTCMonth(),1)/1000;m<=Date.UTC(l.getUTCFullYear(),l.getUTCMonth(),1)/1000;){mi.push(m);var d=new Date(m*1000);m=Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+1,1)/1000}
+ function show(){
+  var d0=new Date(CM*1000),y=d0.getUTCFullYear(),mo=d0.getUTCMonth(),dim=new Date(Date.UTC(y,mo+1,0)).getUTCDate(),off=d0.getUTCDay(),tot=0,td=0,cells='',row=0,rn=0,rc=0,hd='';
+  for(var k=0;k<7;k++)hd+='<div class="gh">'+WS[k]+'</div>';
+  for(var i=0;i<off;i++)cells+='<div class="cl e"></div>';
+  for(var dd=1;dd<=dim;dd++){var t=Date.UTC(y,mo,dd)/1000,x=D[t],n=x?x.w+x.x:0,v=x?x.p+x.l:0,dw=(off+dd-1)%7,we=dw===0||dw===6;
+   if(n){tot+=v;td++;rn+=v;rc+=n}
+   cells+='<div class="cl'+(we&&!n?' we':'')+'"><div class="dy">'+dd+'</div>'+(n?'<div class="cn">'+n+' صفقة</div><div class="cv '+(v>=0?'up':'dn')+'">'+ab(v)+'</div>':'<div class="cn">'+(we?'عطلة':'')+'</div>')+'</div>';
+   if(dw===6||dd===dim){if(dd===dim)for(var z=dw+1;z<7&&dw!==6;z++)cells+='<div class="cl e"></div>';if(rc)cells+='<div class="wt">إجمالي الأسبوع: '+sg(rn)+' · '+rc+' صفقة</div>';rn=0;rc=0}}
+  var ix=mi.indexOf(CM);
+  el.innerHTML='<h2>تقويم الأرباح</h2><div class="cw"><button id="mp" aria-label="الشهر السابق"'+(ix<=0?' disabled':'')+'>›</button><b>'+MO[mo]+' '+y+'</b><button id="mx" aria-label="الشهر التالي"'+(ix>=mi.length-1?' disabled':'')+'>‹</button></div><div class="cs"><span>ربح الشهر: '+sg(tot)+'</span><span>أيام التداول: <b>'+td+'</b></span></div><div class="gw">'+hd+cells+'</div>';
+  document.getElementById('mp').onclick=function(){CM=mi[ix-1];show()};document.getElementById('mx').onclick=function(){CM=mi[ix+1];show()}}
+ if(mi.indexOf(CM)<0)CM=mi[mi.length-1];show()}
+function more(){
+ var S0=R.summaryIndicators||{},L=R.longShortIndicators||{},K=R.risksIndicators||{},SM=R.summary||{},T=(R.symbolTypes||{}).type||[],c=function(a,i){return a&&a[i]!=null?a[i]:0};
+ var typ=A.type==='demo'?'حساب تجريبي':A.type==='real'?'حساب حقيقي':'حساب',all=per0(),
+ tn={'Currency':'عملات','Commodities':'سلع ومعادن','Currency Crypto':'عملات رقمية'};
+ return '<h1>المزيد</h1><div class="card gd" style="margin-top:12px"><div class="acc"><div class="av">'+esc((A.name||'A').charAt(0).toUpperCase())+'</div><div style="flex:1"><b>'+esc(A.name||'المتداول')+'</b><small>'+typ+(A.account?' #'+esc(A.account):'')+'</small><small>'+esc(A.broker||'')+'</small></div></div><div style="display:flex;justify-content:space-between;border-top:1px solid var(--ln);margin-top:12px;padding-top:10px"><div><small class="mu">الرصيد الإجمالي</small><div style="font-weight:800;font-size:20px">'+mn(all.s1)+'</div></div><div style="text-align:left"><small class="mu">نسبة النجاح</small><div style="font-weight:800;font-size:20px">'+(all.tr?(all.wr*100).toFixed(1)+'%':'—')+'</div></div></div><small class="mu" style="display:block;margin-top:8px">آخر تحديث: '+fd(last,1)+'</small></div>'+
+ '<div class="card"><h2>تقرير الأرباح والخسائر الشامل</h2><div class="row"><span>النمو</span><b>'+pc(R.growth.growth)+'</b></div><div class="row"><span>أقصى تراجع</span><b>'+pc(S0.drawdown||0)+'</b></div><div class="row"><span>معامل الربح</span><b>'+(S0.profit_factor>=0?(+S0.profit_factor).toFixed(2):'—')+'</b></div><div class="row"><span>نسبة شارب</span><b>'+(+S0.sharp_ratio).toFixed(2)+'</b></div><div class="row"><span>معامل الاسترداد</span><b>'+(+S0.recovery_factor).toFixed(2)+'</b></div><div class="row"><span>أقصى حمل على الإيداع</span><b>'+pc(S0.deposit_load||0)+'</b></div><div class="row"><span>صفقات أسبوعياً (متوسط)</span><b>'+S0.trades_per_week+'</b></div><div class="row"><span>متوسط مدة الصفقة</span><b>'+ht(S0.hold_time||0)+'</b></div><div class="row"><span>أطول سلسلة رابحة</span><b>'+c(K.max_consecutive_trades,0)+' صفقة ('+sg(c(K.max_consecutive_profit,0))+')</b></div><div class="row"><span>أطول سلسلة خاسرة</span><b>'+c(K.max_consecutive_trades,1)+' صفقة ('+sg(c(K.max_consecutive_profit,1))+')</b></div></div>'+
+ '<div class="card"><h2>الشراء والبيع (كل الفترة)</h2>'+[['شراء',0],['بيع',1]].map(function(k){var i=k[1];return '<div class="row"><span>'+k[0]+': '+c(L.trades,i)+' صفقة، رابحة '+c(L.win_trades,i)+'</span><b>'+sg(c(L.netto_pl,i))+'</b></div>'}).join('')+'</div>'+
+ '<div class="card"><h2>الإيداع والسحب</h2><div class="row"><span>إجمالي الإيداع</span><b>'+mn(c(SM.deposit,0))+' ('+c(SM.deposit,1)+')</b></div><div class="row"><span>إجمالي السحب</span><b>'+mn(c(SM.withdrawal,0))+' ('+c(SM.withdrawal,1)+')</b></div></div>'+
+ (T.length?'<div class="card"><h2>الصفقات حسب نوع الأداة</h2>'+T.map(function(r){return '<div class="row"><span>'+(tn[r[0]]||esc(r[0]))+'</span><b>'+r[1]+' صفقة</b></div>'}).join('')+'</div>':'')+
+ '<p class="risk">تنبيه المخاطر: التداول ينطوي على مخاطر عالية وقد تخسر رأس مالك. النتائج السابقة لا تضمن نتائج مستقبلية، وهذه البيانات للاطلاع فقط وليست نصيحة استثمارية. التواريخ والأوقات بتوقيت خادم الوسيط.</p>'}
+function per0(){var s=SEL;SEL='all';var o=per();SEL=s;return o}
 load();
 })();
 </script>
